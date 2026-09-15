@@ -275,6 +275,7 @@ Generators, validators, and standalone utilities that improve the extension deve
 - [Manifest Validator (Mozilla Discourse)](https://discourse.mozilla.org/t/manifest-v3-validation-tools/102915) - Community thread discussing available manifest validation approaches for MV3 extensions.
 - [webextension-toolbox generator](https://github.com/webextension-toolbox/generator-web-extension) - Yeoman generator that scaffolds a cross-browser extension project using webextension-toolbox as the compiler.
 - [vite-plugin-web-extension (samrum) create CLI](https://github.com/samrum/create-vite-plugin-web-extension) - Interactive CLI for scaffolding new extension projects using `@samrum/vite-plugin-web-extension` with framework choice.
+- [decant-core](https://github.com/Covai-Labs/decant-core) - Shared JavaScript parsers and content extraction utilities for browser extensions, including AI conversations and web pages.
 
 ---
 
