@@ -149,6 +149,7 @@ Plugins and CLI tools for integrating browser extension builds into modern toolc
 - [webpack-webextension-plugin](https://github.com/webextension-toolbox/webpack-webextension-plugin) - Webpack plugin that compiles WebExtension manifest.json files and adds smart auto-reload during development.
 - [webext-fun (fregante)](https://github.com/fregante/webext-fun) - Collection of small, focused WebExtension utility packages covering patterns, permissions, content scripts, and tools.
 - [webext-content-scripts](https://github.com/fregante/webext-content-scripts) - Utility functions for injecting content scripts programmatically from the background in both MV2 and MV3.
+- [vite-mv3-sw-compile-persist](https://github.com/GameGC/vite-mv3-sw-compile-persist) - Build-time Vite plugin that makes MV3 background worker state and long timers survive restarts using chrome.storage and chrome.alarms.
 
 ---
 
