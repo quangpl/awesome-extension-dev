@@ -190,6 +190,7 @@ Privacy-respecting analytics and payment solutions designed for browser extensio
 - [Plausible Analytics](https://plausible.io/) - Privacy-friendly, cookie-free web analytics with a lightweight script, GDPR-compliant, usable from extension options or web app sidecars.
 - [Umami](https://umami.is/) - Open-source, self-hostable privacy-focused analytics alternative to Google Analytics, suitable for extension landing pages and companion web apps.
 - [PostHog](https://posthog.com/) - Open-source product analytics platform with session recording and feature flags, deployable self-hosted for full data control.
+- [Moderok](https://moderok.dev/) - Analytics for browser extensions, covering installs, active users, feature usage, and errors.
 
 ---
 
